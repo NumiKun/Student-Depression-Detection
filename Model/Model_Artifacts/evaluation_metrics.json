@@ -1,0 +1,87 @@
+{
+  "test_metrics": {
+    "roc_auc": 0.7191934660541093,
+    "pr_auc": 0.47696021615443895,
+    "brier_raw": 0.1734469355270315,
+    "brier_calibrated": 0.1734070133326252,
+    "precision_at_screening": 0.3442340791738382,
+    "recall_at_screening": 0.8333333333333334,
+    "f1_at_screening": 0.48721071863581,
+    "f2_at_screening": 0.6489292667099286,
+    "flagged_share": 0.6506159014557671,
+    "prevalence": 0.2687569988801792
+  },
+  "confidence_intervals": {
+    "estimate": {
+      "ROC-AUC": 0.7191934660541093,
+      "PR-AUC": 0.47696021615443895
+    },
+    "ci_lower_2.5": {
+      "ROC-AUC": 0.6834980223939255,
+      "PR-AUC": 0.4157295283983238
+    },
+    "ci_upper_97.5": {
+      "ROC-AUC": 0.7571442829872443,
+      "PR-AUC": 0.5466165279551968
+    }
+  },
+  "comparison": {
+    "ROC-AUC": {
+      "Logistic Regression baseline (screening)": 0.6875638080653395,
+      "Tuned CatBoost (screening, final)": 0.7191934660541093,
+      "CatBoost reference (with Health_condition)": 0.9993172537008678
+    },
+    "PR-AUC": {
+      "Logistic Regression baseline (screening)": 0.4401716873659852,
+      "Tuned CatBoost (screening, final)": 0.47696021615443895,
+      "CatBoost reference (with Health_condition)": 0.9984915385630602
+    }
+  },
+  "risk_table": {
+    "students": {
+      "Low": 312,
+      "Medium": 178,
+      "High": 403
+    },
+    "depressed": {
+      "Low": 40,
+      "Medium": 38,
+      "High": 162
+    },
+    "observed_depression_rate_pct": {
+      "Low": 12.8,
+      "Medium": 21.3,
+      "High": 40.2
+    },
+    "share_of_students_pct": {
+      "Low": 34.9,
+      "Medium": 19.9,
+      "High": 45.1
+    },
+    "share_of_all_positives_pct": {
+      "Low": 16.7,
+      "Medium": 15.8,
+      "High": 67.5
+    }
+  },
+  "fairness_gaps": {
+    "recall_gap": {
+      "Family_background": 0.3970588235294118,
+      "Gender": 0.24303373140582452,
+      "Home_division": 0.2777777777777778,
+      "Living_style": 0.011497556769186512
+    },
+    "fpr_gap": {
+      "Family_background": 0.2940889106008793,
+      "Gender": 0.17115698402458923,
+      "Home_division": 0.15674418604651164,
+      "Living_style": 0.1905567633991871
+    },
+    "selection_rate_gap": {
+      "Family_background": 0.3325549212938938,
+      "Gender": 0.19355851521750145,
+      "Home_division": 0.13260489510489515,
+      "Living_style": 0.15265329349836398
+    }
+  }
+}

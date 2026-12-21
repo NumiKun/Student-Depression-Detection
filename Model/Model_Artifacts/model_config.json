@@ -1,0 +1,68 @@
+{
+  "seed": 42,
+  "algorithm": "CatBoostClassifier",
+  "target": "Depression",
+  "positive_label": "Yes",
+  "numeric_features": [
+    "Age",
+    "Current_semester",
+    "CGPA",
+    "Cost_without_study",
+    "Cost_per_Semester",
+    "Semester_Zero_Flag",
+    "Cost_Zero_Flag",
+    "Low_CGPA_Flag",
+    "Isolated_Bachelor"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Family_background",
+    "Relationship_status",
+    "Marital_status",
+    "Living_style",
+    "friend_circle",
+    "Home_division",
+    "Age_Group"
+  ],
+  "model_features": [
+    "Age",
+    "Current_semester",
+    "CGPA",
+    "Cost_without_study",
+    "Cost_per_Semester",
+    "Semester_Zero_Flag",
+    "Cost_Zero_Flag",
+    "Low_CGPA_Flag",
+    "Isolated_Bachelor",
+    "Gender",
+    "Family_background",
+    "Relationship_status",
+    "Marital_status",
+    "Living_style",
+    "friend_circle",
+    "Home_division",
+    "Age_Group"
+  ],
+  "excluded_features": [
+    "Health_condition"
+  ],
+  "best_params": {
+    "random_strength": 0.5,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 10,
+    "iterations": 300,
+    "depth": 6,
+    "border_count": 128
+  },
+  "screening_threshold": 0.20056058313036568,
+  "screening_recall_target": 0.85,
+  "high_risk_threshold": 0.28729791764433604,
+  "risk_levels": {
+    "Low": "probability < 0.2006",
+    "Medium": "0.2006 <= probability < 0.2873",
+    "High": "probability >= 0.2873"
+  },
+  "train_rows": 3571,
+  "test_rows": 893,
+  "shap_base_value_log_odds": -1.320810451799889
+}

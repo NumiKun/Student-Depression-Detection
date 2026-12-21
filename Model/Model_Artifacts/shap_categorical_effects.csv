@@ -1,0 +1,28 @@
+feature,level,mean_shap,students
+Relationship_status,Single,0.6144305485348193,571
+Gender,Female,0.2415202790192215,490
+friend_circle,No,0.23535127766890057,255
+Family_background,Lower Middle class,0.18906890091532325,246
+Home_division,Rangpur,0.14135954564061043,80
+Home_division,Barisal,0.14096298345692454,60
+Home_division,Chittagong,0.13236832512482383,77
+Marital_status,Unmarried,0.12932143460416975,737
+Home_division,Mymensingh,0.11337570591585103,69
+Home_division,Rajshahi,0.10407475499861542,105
+Home_division,Sylhet,0.08518626089421036,90
+Family_background,Middle class,0.04758584197071881,506
+Age_Group,25+,0.04310880725193811,165
+Home_division,Khulna,0.03267070241817339,126
+Living_style,Family,0.018283162483509235,396
+Age_Group,<=20,0.008827400243807276,136
+Age_Group,23-24,-0.009302043090001391,312
+Living_style,Bachelor,-0.014135507355510274,497
+Age_Group,21-22,-0.021326665458248475,280
+friend_circle,Yes,-0.08709042751947298,638
+Home_division,Dhaka,-0.18652033496665776,286
+Marital_status,Separated,-0.23222076490011814,25
+Gender,Male,-0.25098761722463175,403
+Family_background,Rich class,-0.3560149349446891,141
+Marital_status,Married,-0.6561365924477395,131
+Relationship_status,Complicated,-1.0002474967927129,43
+Relationship_status,In a Relationship,-1.0455491879879966,279
