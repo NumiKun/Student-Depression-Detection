@@ -1,4 +1,4 @@
-#%% md
+﻿#%% md
 # Student Depression Risk Screening: End-to-End Modelling Pipeline
 
 This notebook builds a probabilistic screening model that estimates the risk of depression among university students and translates that probability into three actionable risk levels (Low, Medium, High).
@@ -207,9 +207,9 @@ save_fig("02_depression_rate_by_category")
 numeric_eda = ["Age", "Current_semester", "CGPA", "Cost_without_study"]
 fig, axes = plt.subplots(2, 4, figsize=(20, 8))
 for j, col in enumerate(numeric_eda):
-    sns.histplot(data=df, x=col, hue=TARGET, bins=25, stat="density", common_norm=False, element="step", ax=axes[0, j], palette={0: "#4C72B0", 1: "#C44E52"})
+    sns.histplot(data=df, x=col, hue=TARGET, bins=25, stat="density", common_norm=False, element="step", ax=axes[0, j], palette=["#4C72B0", "#C44E52"])
     axes[0, j].set_title(f"{col} distribution by target")
-    sns.boxplot(data=df, x=TARGET, y=col, ax=axes[1, j], palette={0: "#4C72B0", 1: "#C44E52"})
+    sns.boxplot(data=df, x=TARGET, y=col, ax=axes[1, j], palette=["#4C72B0", "#C44E52"])
     axes[1, j].set_title(f"{col} by target")
 save_fig("03_numeric_distributions")
 
